@@ -1,9 +1,9 @@
 {
   "version_code": 1,
   "version_name": "0.1.0",
-  "url": "https://github.com/abel-ov1/App_W-releases/releases",
-  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "url": "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.0/app-v0.1.0.apk",
+  "sha256": "c095823de5b53ab613a564d121b0f15a797a0a477a52b1c24851dc76b3b28e13",
   "min_supported": 1,
-  "notes": "",
+  "notes": "Merge pull request #56 from abel-ov1/claude/actualizador-ui\n\nfeat: actualizador de APK en Ajustes\n",
   "mandatory": false
 }
