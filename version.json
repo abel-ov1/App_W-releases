@@ -1,9 +1,9 @@
 {
-  "version_code": 1,
-  "version_name": "0.1.0",
-  "url": "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.0/app-v0.1.0.apk",
-  "sha256": "c095823de5b53ab613a564d121b0f15a797a0a477a52b1c24851dc76b3b28e13",
+  "version_code": 2,
+  "version_name": "0.1.1",
+  "url": "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.1/app-v0.1.1.apk",
+  "sha256": "2bfca2f430f46d3654357751ef4c380dee9ba62953394de00958a2cc57928cb8",
   "min_supported": 1,
-  "notes": "Merge pull request #56 from abel-ov1/claude/actualizador-ui\n\nfeat: actualizador de APK en Ajustes\n",
+  "notes": "Merge pull request #60 from abel-ov1/claude/release-manual\n\nRelease: publicar al lanzar manual desde main\n",
   "mandatory": false
 }
