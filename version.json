@@ -1,9 +1,9 @@
 {
-  "version_code": 2,
-  "version_name": "0.1.1",
-  "url": "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.1/app-v0.1.1.apk",
-  "sha256": "2bfca2f430f46d3654357751ef4c380dee9ba62953394de00958a2cc57928cb8",
+  "version_code": 3,
+  "version_name": "0.1.2",
+  "url": "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.2/app-v0.1.2.apk",
+  "sha256": "dec78b4379e3be5df4f75f5ff89b72707460d84d0e3ac7861bc301625582ef1f",
   "min_supported": 1,
-  "notes": "Merge pull request #60 from abel-ov1/claude/release-manual\n\nRelease: publicar al lanzar manual desde main\n",
+  "notes": "chore: subir version a 0.1.2 (versionCode 3) (#65)\n\nClaude-Session: https://claude.ai/code/session_019ez3WTFdt4GBZ7qQHTpT1N\n\nCo-authored-by: Claude <noreply@anthropic.com>\n",
   "mandatory": false
 }
