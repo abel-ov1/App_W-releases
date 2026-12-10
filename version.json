@@ -1,9 +1,9 @@
 {
-  "version_code": 5,
-  "version_name": "0.1.4",
-  "url": "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.4/app-v0.1.4.apk",
-  "sha256": "c33ef0088590145df0b5fc2af0f62cf86f5d6fac7f385e85b5518e3407d51a3d",
+  "version_code": 6,
+  "version_name": "0.1.5",
+  "url": "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.5/app-v0.1.5.apk",
+  "sha256": "d33d4dc41cd602a2a558148de1f9a1ed0c2bcc3ca72f8278c5835c3117c4ea0a",
   "min_supported": 1,
-  "notes": "Merge pull request #76 from abel-ov1/chore/release-0.1.4\n\nchore(release): bump Android version to 0.1.4\n",
+  "notes": "Merge pull request #78 from abel-ov1/chore/release-0.1.5\n\nVersión 0.1.5: respaldo WiFi local sin internet y conexión a Supabase activa\n",
   "mandatory": false
 }
