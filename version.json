@@ -1,9 +1,9 @@
 {
-  "version_code": 8,
-  "version_name": "0.1.7",
-  "url": "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.7/app-v0.1.7.apk",
-  "sha256": "b406c223ad1d782bcfe4a890fcfa61a2228fd7022a96c4674bf4d577c9df7aaf",
+  "version_code": 9,
+  "version_name": "0.1.8",
+  "url": "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.8/app-v0.1.8.apk",
+  "sha256": "9404483fd587a03e7c84e8d40e01deb01fa0c03171d85bf8362850ff2294b91a",
   "min_supported": 1,
-  "notes": "Merge pull request #84 from abel-ov1/claude/project-thread-019lj3\n\nSubir versión a 0.1.7\n",
+  "notes": "Merge pull request #93 from abel-ov1/chore/release-0.1.8\n\nchore(release): bump Android version to 0.1.8\n",
   "mandatory": false
 }
