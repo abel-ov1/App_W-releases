@@ -1,9 +1,9 @@
 {
-  "version_code": 7,
-  "version_name": "0.1.6",
-  "url": "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.6/app-v0.1.6.apk",
-  "sha256": "79e9aa008cfa208a08c1811d257f2eeefa3872c04f18d27151f97844f1904030",
+  "version_code": 8,
+  "version_name": "0.1.7",
+  "url": "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.7/app-v0.1.7.apk",
+  "sha256": "b406c223ad1d782bcfe4a890fcfa61a2228fd7022a96c4674bf4d577c9df7aaf",
   "min_supported": 1,
-  "notes": "chore(release): versión 0.1.6 (versionCode 7) (#82)\n\nClaude-Session: https://claude.ai/code/session_019ez3WU4DojzUjpC8pUmF4p\n\nCo-authored-by: Claude <noreply@anthropic.com>\n",
+  "notes": "Merge pull request #84 from abel-ov1/claude/project-thread-019lj3\n\nSubir versión a 0.1.7\n",
   "mandatory": false
 }
