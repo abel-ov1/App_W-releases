@@ -1,9 +1,9 @@
 {
-    "version_code":  12,
-    "version_name":  "0.1.11",
-    "url":  "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.11/app-v0.1.11.apk",
-    "sha256":  "ef7b7053081f3a949f44ffef4854b7308e68974fab322c7a6a113ec4cfe8699d",
+    "version_code":  13,
+    "version_name":  "0.1.12",
+    "url":  "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.12/app-v0.1.12.apk",
+    "sha256":  "081e76a4f6a21d7082c116dd68bf2a23531b4bfa5e1f2a6a338bf9ca8a929110",
     "min_supported":  1,
-    "notes":  "chore: bump version to 0.1.11 (#122)\n\nClaude-Session: https://claude.ai/code/session_019ez3WUKVLZbrZir63aeVW7\n\nCo-authored-by: Claude \u003cnoreply@anthropic.com\u003e\n",
+    "notes":  "Novedades de la 0.1.12:\n- Arreglos de texto grande, pantalla y tablet.\n- Menu horizontal.\n- Aviso \"Sin internet\" que refleja la red real.\n- PIN de 4 digitos.\n- Descuentos por linea con el PIN del dueno.\n- Impresora compacta.\n- Vinculacion automatica del celular del dueno.\n- Nueva pestana Inicio.\n",
     "mandatory":  false
 }
