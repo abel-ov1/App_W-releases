@@ -1,9 +1,9 @@
 {
-    "version_code":  13,
-    "version_name":  "0.1.12",
-    "url":  "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.12/app-v0.1.12.apk",
-    "sha256":  "081e76a4f6a21d7082c116dd68bf2a23531b4bfa5e1f2a6a338bf9ca8a929110",
+    "version_code":  14,
+    "version_name":  "0.1.13",
+    "url":  "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.13/app-v0.1.13.apk",
+    "sha256":  "8d167932391d5668290f48b359fbd132ca61103908a63c5cb73f90642e638302",
     "min_supported":  1,
-    "notes":  "Novedades de la 0.1.12:\n- Arreglos de texto grande, pantalla y tablet.\n- Menu horizontal.\n- Aviso \"Sin internet\" que refleja la red real.\n- PIN de 4 digitos.\n- Descuentos por linea con el PIN del dueno.\n- Impresora compacta.\n- Vinculacion automatica del celular del dueno.\n- Nueva pestana Inicio.\n",
+    "notes":  "Novedades de la 0.1.13:\n- Catalogo de productos compartido entre los celulares del negocio.\n- Control de costos del dueno: las ganancias salen correctas.\n- Las ventas guardan el costo correcto aunque cambie despues.\n- Modo de ensayo separado: no mezcla datos de prueba con los reales.\n- Base para ver los cambios en tiempo real entre celulares.\n",
     "mandatory":  false
 }
