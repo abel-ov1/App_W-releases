@@ -1,9 +1,9 @@
 {
-    "version_code":  15,
-    "version_name":  "0.1.14",
-    "url":  "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.14/app-v0.1.14.apk",
-    "sha256":  "1f1ce631adad435d57c172c374edcb328e5b11d2fc4221473d9a9099dcef2d38",
+    "version_code":  16,
+    "version_name":  "0.1.15",
+    "url":  "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.15/app-v0.1.15.apk",
+    "sha256":  "929972962a863c827fa069877b380e8c85048d480384f0f27e46a21510b97e26",
     "min_supported":  1,
-    "notes":  "Novedades de la 0.1.14:\n- Los botones de venta por kilo tienen el texto mas grande.\n- Las tarjetas del carrito son mas compactas y hay un boton para vaciar la venta.\n- La fecha aparece debajo de la hora.\n- Cerrar la caja ya no cierra la sesion del usuario.\n- La categoria del producto se elige en una lista desplegable.\n- Nuevo menu de acciones en cada producto del inventario.\n- Los botones ya no quedan tapados por la parte baja de la pantalla.\n- Los usuarios vinculados llegan como activos a los otros celulares.\n- El boton Atras regresa a la pantalla anterior en toda la app.\n- Puedes poner un nombre rapido a cada venta en espera.\n",
+    "notes":  "Novedades de la 0.1.15:\n- Cerrar el turno guarda el Reporte Z con los totales de ese momento, y se puede reimprimir igual mas tarde.\n- Si anulas una venta de un turno ya cerrado, la app te avisa del retiro pendiente al abrir el siguiente turno.\n- Las devoluciones de ventas pagadas en efectivo, tarjeta o fiado devuelven cada parte como corresponde.\n- Devolver o anular una venta fiada baja la deuda del cliente, y los descuentos se reparten bien.\n- Los abonos de clientes en efectivo entran al turno y al Reporte Z.\n- Todos los datos de la tienda (productos, ventas, clientes, caja, precios, proveedores y compras) llegan a todos los celulares.\n- Los celulares de la tienda se pasan los datos por WiFi aunque no haya internet, y se ponen al dia solos.\n- Vender y el encabezado tienen un diseno nuevo, mas claro y que se adapta mejor a cada pantalla.\n- El descuento ya no se pierde al cambiar de venta.\n- Las pantallas se adaptan al tamano del celular y de la letra: nada se corta con letra grande.\n- El ticket impreso se ve mejor en papel de 58 y 80 mm.\n- Si la app se cierra por un error, queda un registro en Ajustes \u003e Errores de la app.\n",
     "mandatory":  false
 }
