@@ -1,9 +1,9 @@
 {
-    "version_code":  20,
-    "version_name":  "0.1.19",
-    "url":  "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.19/app-v0.1.19.apk",
-    "sha256":  "eaf765a5ec59ccc24e2ea9697565b14da83918c043068bf050af5273b868527d",
+    "version_code":  21,
+    "version_name":  "0.1.20",
+    "url":  "https://github.com/abel-ov1/App_W-releases/releases/download/v0.1.20/app-v0.1.20.apk",
+    "sha256":  "f76d4dd2376b3911a7e7ba690aec07aa6a6a2e5a839cdad0768c79dead869abb",
     "min_supported":  1,
-    "notes":  "Novedades de la 0.1.19:\n- Precio mayorista por producto, para una venta (tocando su nombre) o para un cliente marcado como mayorista. Un trabajador necesita el PIN del dueno.\n- Sacos: arroz y otros productos por kilo se venden, compran y devuelven tambien por saco, con su propio precio.\n- El costo es obligatorio al crear, editar o recibir un producto.\n- Diseno nuevo en todas las pantallas y ventanas, tambien con letra grande y en tablet.\n- Vincular un celular es mas simple: un solo codigo en Ajustes \u003e Celulares, sin elegir rol. Cada uno entra con su usuario y su PIN.\n- Primero se vincula el celular y despues se entra: sin vincular no se llega al PIN.\n- Todos los datos de la tienda llegan a todos los celulares, y cada usuario ve solo lo que le toca.\n- El dueno puede cerrar desde Inicio el turno que un cajero dejo abierto; queda \"Cerrado por\" en el reporte.\n- Se puede escribir el fondo inicial de la caja, con centimos.\n- En Mixto con fiado, \"Elegir cliente\" abre la lista de clientes.\n- \"QR\" en lugar de \"Billetera Digital\" al cobrar.\n- Los celulares desvinculados se pueden quitar de la lista.\n- Aviso claro al cambiar un PIN, y si falla el Reporte Z se puede reintentar.\n",
+    "notes":  "Novedades de la 0.1.20:\n- Productos por caja: anota cuantas unidades trae, su costo y su precio de venta. Al vender, 24 unidades se cobran como 1 caja si sale mas barato.\n- El stock y el aviso de \"quedan pocos\" se pueden escribir en sacos o cajas: 5 sacos de 49 kg = 245 kg.\n- La tarjeta \"Saco\" o \"Caja\" solo sale al vender si tiene precio de venta y alcanza el stock.\n- Los campos ahora se llaman \"Venta del saco\" y \"Venta de la caja\", para no confundirlos con el costo.\n- El dueno puede eliminar de la lista a un usuario inactivo; sus ventas conservan el nombre.\n- La lista de celulares se ve sin PIN; los cambios si lo piden.\n- Con internet, los cambios se envian al momento a los demas celulares.\n- La sesion sigue abierta al cerrar la app; el PIN se pide al cerrar sesion o cambiar de usuario.\n- Impresora: ticket completo, sin letras cortadas, y la prueba imprime un ticket de ejemplo.\n- Carrito mas compacto y precios sin espacio: S/185.\n- Actualiza todos los celulares antes de poner precios de caja.\n",
     "mandatory":  false
 }
